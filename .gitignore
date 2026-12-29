@@ -1,0 +1,5 @@
+target/
+*.key
+genome.bin
+.ribocoin*/
+/ribocoin
